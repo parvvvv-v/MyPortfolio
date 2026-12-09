@@ -68,7 +68,7 @@ document.addEventListener('visibilitychange',
 
 // <!-- typed js effect starts -->
 var typed = new Typed(".typing-text", {
-    strings: ["web development", "machine learning", "agentic AI"],
+    strings: ["web designing", "problem solving", "software development", "data analysis"],
     loop: true,
     typeSpeed: 50,
     backSpeed: 25,
